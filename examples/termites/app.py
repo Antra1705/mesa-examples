@@ -20,6 +20,7 @@ def agent_portrayal(agent):
     }
 
 
+# Even the smallest grid must fit the maximum of 1000 termites.
 model_params = {
     "rng": {
         "type": "InputText",
@@ -46,7 +47,7 @@ model_params = {
         "type": "SliderInt",
         "value": 100,
         "label": "Width",
-        "min": 10,
+        "min": 32,
         "max": 500,
         "step": 1,
     },
@@ -54,7 +55,7 @@ model_params = {
         "type": "SliderInt",
         "value": 100,
         "label": "Height",
-        "min": 10,
+        "min": 32,
         "max": 500,
         "step": 1,
     },
